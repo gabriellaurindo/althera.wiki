@@ -42,6 +42,7 @@ The ritual is composed of **three vertical layers**, all centered on the Ritual 
 ---
 
 <img width="653" height="512" alt="ritual_2" src="https://github.com/user-attachments/assets/fae8784c-90e4-4f6c-9007-e58cea2f33dc" />
+<img width="255" height="140" alt="ritual_core_craft" src="https://github.com/user-attachments/assets/ec1692f2-649a-44f6-9b91-bbc1af792113" />
 
 ## ⚠️ Validation Rules
 
