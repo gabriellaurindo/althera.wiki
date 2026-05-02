@@ -8,6 +8,7 @@ This wiki contains detailed explanations of the mod’s systems and mechanics.
 
 ## 📚 Systems
 
+- [Core Systems](Core-Systems)  
 - [Ritual System](Ritual-System)  
 - More systems coming soon...
 
