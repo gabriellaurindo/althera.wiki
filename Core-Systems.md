@@ -1,59 +1,125 @@
 # Core Systems
 
-This page explains the core mechanics of Althera, including your Hero, the mana system, and the spirit state.
+This page explains the main gameplay systems of Althera, including Heroes, mana management, spirit form, progression, and combat behavior.
 
 ---
 
-## 🧍 Hero (Summoned Companion)
+## 🧍 Heroes (Summoned Companions)
 
-Your Hero is your main companion and a central part of progression.
+Heroes are powerful summoned companions that fight alongside the player and represent the core of progression in Althera.
+
+### Basic Features
 
 - Can be summoned using **H**
-- Fights alongside you and targets enemies
+- Automatically follows and protects the player
+- Engages enemies during combat
 - Gains experience by defeating mobs
-- Levels up, increasing **health** and **damage**
+- Levels up over time
+- Becomes stronger through progression
 - Must land the **final hit** to gain experience
 
-The Hero is not temporary — it evolves with you over time.
+Heroes are persistent companions and are designed to evolve alongside the player throughout the game.
+
+---
+
+## ⚔ Hero Classes & Ranks
+
+Each Hero belongs to a specific class and possesses an internal rank that influences overall power scaling.
+
+### Current Classes
+
+- Saber
+- Archer *(planned)*
+- Lancer *(planned)*
+- More classes planned
+
+Classes are intended to define combat archetypes, future abilities, and gameplay specialization.
+
+### Hero Ranks
+
+Current ranks include:
+
+- Common
+- Rare
+- EX
+
+Higher-ranked Heroes generally possess:
+
+- Increased survivability
+- Higher damage output
+- Better internal scaling
+
+Some Heroes may also feature:
+- Unique models
+- Custom textures
+- Exclusive animations
+- Distinct combat behavior
 
 ---
 
 ## 🔮 Mana System
 
-Mana is the resource that controls your Hero’s activity.
+Mana is the primary resource used to maintain your Hero while summoned.
 
-- The Hero **consumes mana over time** while active
-- If you run out of mana, you will not be able to maintain your summon
-- Managing mana is essential for sustained combat
+### Mana Mechanics
 
-This creates a balance between power and resource management.
+- Heroes consume mana while active
+- Running out of mana prevents maintaining the summon
+- Efficient mana management is essential during extended combat
+
+This system creates a balance between combat power and resource management.
 
 ---
 
 ## 👻 Spirit Form
 
-When your Hero is dismissed, it enters a spirit state.
+When dismissed, Heroes enter a spirit state instead of remaining physically active in the world.
 
-While in spirit form:
+### While in Spirit Form
 
-- The Hero is not physically present in the world
-- It **regenerates health faster**
+- The Hero is no longer physically present
+- Health regeneration becomes significantly faster
 - The player gains:
   - **Resistance I**
 
-This state allows recovery before summoning the Hero again.
+Spirit form allows Heroes to recover safely before being summoned again.
 
 ---
 
 ## 📈 Progression
 
-Progression in Althera is continuous and tied to gameplay.
+Progression in Althera is continuous and centered around long-term Hero development.
 
-- Your Hero becomes stronger over time
-- Combat is the main source of experience
-- Growth affects both survivability and damage output
+### Progression Features
 
-As you progress, new systems (such as rituals and classes) become available.
+- Heroes grow stronger through combat
+- Experience is gained primarily through mob kills
+- Progression increases survivability and combat effectiveness
+- New systems become available as development progresses
+
+Althera is designed around long-term expansion and customization, with future plans including:
+
+- Additional Hero classes
+- Expanded rituals
+- Unique combat behaviors
+- Advanced animations
+- More progression systems
+
+---
+
+## 🧩 Data-Driven Hero System
+
+Heroes in Althera are built using a fully data-driven system.
+
+This allows Heroes to dynamically load:
+
+- Models
+- Textures
+- Animations
+- Personality data
+- Combat information
+
+The system is designed to support future expansion and potentially community-created Heroes.
 
 ---
 
@@ -62,3 +128,27 @@ As you progress, new systems (such as rituals and classes) become available.
 - [Ritual System](Ritual-System)
 
 More systems will be added as development continues.
+
+> [!IMPORTANT]
+> At the current stage of development, only one fully playable Hero is publicly available.
+>
+> This temporary limitation exists because the new model, texture, and animation pipeline is still being stabilized and expanded.
+>
+> Aria (EX Rank) is currently the primary showcase Hero featuring:
+>
+> - Custom model
+> - Custom textures
+> - Custom animations
+> - Unique combat behavior
+>
+> Additional Heroes will be added progressively as the system continues to evolve.
+>
+> ---
+>
+> Interested in creating your own Hero?
+>
+> Althera features a fully data-driven Hero system that allows custom Heroes to be created through JSON configuration files.
+>
+> Learn more here:
+>
+> - [Creating Custom Heroes](Creating-Custom-Heroes)
